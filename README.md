@@ -1,5 +1,8 @@
 # SubAgent Tracking System - Comprehensive Training
 
+> **Note**: This is the **training repository** for learning the SubAgent Tracking System.
+> For the **actual implementation**, see: [SubAgent Tracking System](https://github.com/jcmd13/subAgentTracking)
+
 Welcome to the **SubAgent Tracking System Training**! This comprehensive, beginner-friendly course will teach you everything you need to know to use the observability platform for multi-agent workflows.
 
 ## 🎯 What You'll Learn
